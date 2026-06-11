@@ -1,0 +1,34 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.Customer
+
+
+NOTE: Wrote work.Customer (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Contracts
+
+
+NOTE: Wrote work.Contracts (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.CustomerContracts
+
+
+NOTE: Wrote work.CustomerContracts (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.Customer
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
+NOTE: PROC PRINT data=work.Contracts
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables
+NOTE: PROC PRINT data=work.CustomerContracts
+
+NOTE: PROC PRINT completed: 8 observations printed, 2 variables

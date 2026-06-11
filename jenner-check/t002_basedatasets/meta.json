@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_basedatasets",
+  "source_file": "example/saspgm/basedatasets.sas",
+  "source_blob_sha": "191195d51d87517e1fff800aa26e9652d2d2f700",
+  "source_commit": "375fbcfb7b1daea3945dc7666810709095330da3",
+  "tier": "real_macro_caller",
+  "notes": "Ships the repo's %basedatasets macro verbatim; caller invokes it to build the Customer (5) / Contracts (8) / CustomerContracts (8) trio from DATA-step DO loops and prints each."
+}

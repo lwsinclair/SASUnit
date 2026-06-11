@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_comparison",
+  "source_file": "example/saspgm/comparison.sas",
+  "source_blob_sha": "6884e78161693ac6073ee333213f6d160c641afb",
+  "source_commit": "375fbcfb7b1daea3945dc7666810709095330da3",
+  "tier": "real_macro_caller",
+  "notes": "Ships the repo's %comparison macro verbatim; autoexec sets &g_work to the WORK path so the macro's reference text files land there, and the two 10-row series datasets testdata1/testdata2 (differing in one obs) are printed."
+}

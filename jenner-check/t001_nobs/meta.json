@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_nobs",
+  "source_file": "example/saspgm/nobs.sas",
+  "source_blob_sha": "1e31504a1d0c8db66fc3d41f3e7e89de1c5dac2f",
+  "source_commit": "375fbcfb7b1daea3945dc7666810709095330da3",
+  "tier": "real_macro_caller",
+  "notes": "Ships the repo's %nobs macro verbatim; caller builds a 5-row in-line WORK.sales and writes the returned NLOBS count (5) to WORK.result, printed via PROC PRINT."
+}

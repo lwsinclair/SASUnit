@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T18:06:37.768273Z",
+  "_captured_run_id": "r_019eb7dd4cfc75e0956ac6e6fd0969aa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.points (8 rows, 2 columns).",
+    "NOTE: Output dataset work.fit written.",
+    "NOTE: OUTEST dataset work.parms written with 1 observations."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

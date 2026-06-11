@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_regression",
+  "source_file": "example/saspgm/regression.sas",
+  "source_blob_sha": "9edd3f903a47e0e72b69f670e82ee30d29287098",
+  "source_commit": "375fbcfb7b1daea3945dc7666810709095330da3",
+  "tier": "real_macro_caller",
+  "notes": "Ships the repo's %regression macro verbatim; caller fits y=x over an 8-point sample, producing the OUTEST parameter table (R-Square 0.9988), the fitted-value dataset, an RTF report and the PROC REG diagnostic plots."
+}
